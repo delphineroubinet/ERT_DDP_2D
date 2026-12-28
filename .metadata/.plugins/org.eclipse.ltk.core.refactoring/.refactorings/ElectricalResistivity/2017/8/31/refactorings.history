@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;ElectricalResistivity/PERFORM_Old.cpp&apos; to &apos;PERFORM.cpp&apos;" description="Rename resource &apos;PERFORM_Old.cpp&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="PERFORM_Old.cpp" name="PERFORM.cpp" stamp="1501648677503" updateReferences="true"/>
+</session>

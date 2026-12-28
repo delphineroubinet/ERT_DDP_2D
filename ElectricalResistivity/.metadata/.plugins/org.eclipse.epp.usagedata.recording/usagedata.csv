@@ -1,0 +1,62 @@
+what,kind,bundleId,bundleVersion,description,time
+started,bundle,org.eclipse.equinox.p2.operations,2.0.0.v20100510,"org.eclipse.equinox.p2.operations",1500899376550
+started,bundle,org.eclipse.equinox.p2.reconciler.dropins,1.1.2.R36x_v20110114,"org.eclipse.equinox.p2.reconciler.dropins",1500899376550
+started,bundle,org.eclipse.equinox.p2.repository,2.0.2.R36x_v20110111-1500,"org.eclipse.equinox.p2.repository",1500899376551
+started,bundle,org.eclipse.equinox.p2.ui.sdk.scheduler,1.0.0.v20100507-1815,"org.eclipse.equinox.p2.ui.sdk.scheduler",1500899376551
+started,bundle,org.eclipse.equinox.p2.updatechecker,1.1.101.R36x_v20100823,"org.eclipse.equinox.p2.updatechecker",1500899376551
+started,bundle,org.eclipse.equinox.preferences,3.3.0.v20100503,"org.eclipse.equinox.preferences",1500899376552
+started,bundle,org.eclipse.equinox.registry,3.5.0.v20100503,"org.eclipse.equinox.registry",1500899376552
+started,bundle,org.eclipse.equinox.security,1.0.200.v20100503,"org.eclipse.equinox.security",1500899376560
+started,bundle,org.eclipse.equinox.util,1.0.200.v20100503,"org.eclipse.equinox.util",1500899376562
+started,bundle,org.eclipse.help,3.5.0.v20100524,"org.eclipse.help",1500899376564
+started,bundle,org.eclipse.jface,3.6.2.M20110210-1200,"org.eclipse.jface",1500899376566
+started,bundle,org.eclipse.jsch.core,1.1.200.I20100505-1245,"org.eclipse.jsch.core",1500899376570
+started,bundle,org.eclipse.mylyn.bugzilla.core,3.4.2.v20100902-0100-e3x,"org.eclipse.mylyn.bugzilla.core",1500899376570
+started,bundle,org.eclipse.mylyn.bugzilla.ui,3.4.3.v20110131-0100-e3x,"org.eclipse.mylyn.bugzilla.ui",1500899376571
+started,bundle,org.eclipse.mylyn.commons.net,3.4.1.v20100625-2100-e3x,"org.eclipse.mylyn.commons.net",1500899376571
+started,bundle,org.eclipse.mylyn.commons.ui,3.4.0.v20100608-0100-e3x,"org.eclipse.mylyn.commons.ui",1500899376572
+started,bundle,org.eclipse.mylyn.context.core,3.4.1.v20100909-0100-e3x,"org.eclipse.mylyn.context.core",1500899376572
+started,bundle,org.eclipse.mylyn.context.ui,3.4.2.v20110131-0100-e3x,"org.eclipse.mylyn.context.ui",1500899376573
+started,bundle,org.eclipse.mylyn.monitor.ui,3.4.1.v20110131-0100-e3x,"org.eclipse.mylyn.monitor.ui",1500899376573
+started,bundle,org.eclipse.mylyn.tasks.ui,3.4.3.v20110131-0100-e3x,"org.eclipse.mylyn.tasks.ui",1500899376573
+started,bundle,org.eclipse.mylyn.team.ui,3.4.3.v20110131-0100-e3x,"org.eclipse.mylyn.team.ui",1500899376574
+started,bundle,org.eclipse.team.core,3.5.101.R36x_v20110203-1036,"org.eclipse.team.core",1500899376574
+started,bundle,org.eclipse.team.cvs.core,3.3.301.R36x_v20110119-0815,"org.eclipse.team.cvs.core",1500899376575
+started,bundle,org.eclipse.team.cvs.ui,3.3.302.R36x_v20110203-1036,"org.eclipse.team.cvs.ui",1500899376575
+started,bundle,org.eclipse.team.ui,3.5.102.R36x_v20110203-1036,"org.eclipse.team.ui",1500899376576
+started,bundle,org.eclipse.ui,3.6.2.M20110203-1100,"org.eclipse.ui",1500899376577
+started,bundle,org.eclipse.ui.console,3.5.0.v20100526,"org.eclipse.ui.console",1500899376577
+started,bundle,org.eclipse.ui.forms,3.5.2.r36_v20100702,"org.eclipse.ui.forms",1500899376577
+started,bundle,org.eclipse.ui.ide,3.6.2.M20101201-0800,"org.eclipse.ui.ide",1500899376578
+started,bundle,org.eclipse.ui.net,1.2.100.I20100505-1245,"org.eclipse.ui.net",1500899376579
+started,bundle,org.eclipse.ui.views,3.5.1.M20110202-0800,"org.eclipse.ui.views",1500899376579
+started,bundle,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"org.eclipse.ui.workbench",1500899376580
+started,bundle,org.eclipse.update.configurator,3.3.100.v20100512,"org.eclipse.update.configurator",1500899376580
+started,bundle,org.eclipse.update.core,3.2.402.R36x_v20100629,"org.eclipse.update.core",1500899376581
+started,bundle,org.eclipse.update.scheduler,3.2.300.v20100512,"org.eclipse.update.scheduler",1500899376581
+os,sysinfo,,,"macosx",1500899376584
+arch,sysinfo,,,"x86_64",1500899376584
+ws,sysinfo,,,"cocoa",1500899376584
+locale,sysinfo,,,"fr_FR",1500899376584
+processors,sysinfo,,,"4",1500899376584
+java.runtime.name,sysinfo,,,"Java(TM) SE Runtime Environment",1500899376584
+java.runtime.version,sysinfo,,,"1.6.0_65-b14-468-11M4833",1500899376584
+java.specification.name,sysinfo,,,"Java Platform API Specification",1500899376584
+java.specification.vendor,sysinfo,,,"Sun Microsystems Inc.",1500899376584
+java.specification.version,sysinfo,,,"1.6",1500899376584
+java.vendor,sysinfo,,,"Apple Inc.",1500899376584
+java.version,sysinfo,,,"1.6.0_65",1500899376584
+java.vm.info,sysinfo,,,"mixed mode",1500899376584
+java.vm.name,sysinfo,,,"Java HotSpot(TM) 64-Bit Server VM",1500899376584
+java.vm.specification.name,sysinfo,,,"Java Virtual Machine Specification",1500899376584
+java.vm.specification.vendor,sysinfo,,,"Sun Microsystems Inc.",1500899376584
+java.vm.specification.version,sysinfo,,,"1.0",1500899376584
+java.vm.vendor,sysinfo,,,"Apple Inc.",1500899376584
+java.vm.version,sysinfo,,,"20.65-b04-468",1500899376584
+deactivated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1500899399281
+activated,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1500899401291
+closed,workbench,org.eclipse.ui.workbench,3.6.2.M20110210-1200,"",1500899401375
+started,bundle,org.eclipse.compare.core,3.5.101.R36x_v20100929-0800,"org.eclipse.compare.core",1500899401519
+started,bundle,org.eclipse.compare,3.5.101.R36x_v20100929-0800,"org.eclipse.compare",1500899401523
+stopped,bundle,org.eclipse.cdt.debug.mi.ui,6.1.0.201102110609,"org.eclipse.cdt.debug.mi.ui",1500899401619
+stopped,bundle,org.eclipse.cdt.debug.mi.core,7.0.1.201102110609,"org.eclipse.cdt.debug.mi.core",1500899401624

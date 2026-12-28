@@ -1,0 +1,51 @@
+/*
+ * FractureMesh.h
+ *
+ *  Created on: Jun 27, 2012
+ *      Author: delphine
+ */
+
+#ifndef FRACTUREMESH_H_
+#define FRACTUREMESH_H_
+
+#include "../Utilitaries/Geometry/FluxPoint2D.h"
+#include "../Utilitaries/Geometry/Pointcpp.h"
+#include "../Utilitaries/Math/RandomNumber.h"
+#include "../Utilitaries/Geometry/Segment.h"
+#include "../Utilitaries/Constantes.h"
+
+
+// definition of a mesh
+class FractureMesh{
+public:
+	FluxPoint2D p_ori; /**< origin of the mesh. */
+	FluxPoint2D p_tar;	/**< target of the mesh. */
+	double velocity;	/**< the velocity in the mesh */
+	double aperture;	// mesh aperture
+	int mesh_index; /**< the index of the mesh .*/
+	std::vector<int> neigh_meshes;	/**< the neighboring meshes.*/
+	double conductivity;
+	double averaged_hydraulic_head;
+public:
+	FractureMesh(){};
+	virtual ~FractureMesh(){};
+	FractureMesh(FluxPoint2D,FluxPoint2D,double,double,int,std::vector<int>);
+	FractureMesh(FluxPoint2D,FluxPoint2D,double,double,int);
+	FractureMesh(FluxPoint2D,FluxPoint2D,double,double);
+	FractureMesh(FluxPoint2D,FluxPoint2D,double);
+	FractureMesh(Segment2D,double,double);
+	FractureMesh(Segment2D,double);
+	double ReturnLength();
+	CgalPoint2D ReturnCenter();
+	double ReturnAngle();
+	Segment2D ReturnSegment();
+	double ReturnTransmissivity();
+	double ReturnConductance();
+	double ReturnPermeability();
+	//double ReturnQeff(std::map<double,double>);
+	double ReturnQeff();
+	double ReturnFlowVelocityNormal(int);
+};
+
+
+#endif /* FRACTUREMESH_H_ */
